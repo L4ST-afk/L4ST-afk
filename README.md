@@ -144,7 +144,7 @@
 
 ## 教狮 · Quosinus（待发布）
 
-<img src="assets/quosinus.jpg" alt="教狮 Quosinus — 黄昏廊下红陶鎏金风狮圆盾，蓝发鲸尾少女探向狮口，橙发长裙少女侧身微拦" width="640">
+<img src="assets/quosinus.jpg" alt="教狮 QUOSINUS — 黄昏廊下红陶鎏金风狮圆盾，蓝发鲸尾少女探向狮口，橙发长裙少女侧身微拦" width="640">
 
 **学习怎么被一步步带上路：先定目标，再探水平，分步开课、即时反馈、中断能续上。**
 
