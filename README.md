@@ -38,12 +38,12 @@
 | 题名 | 学名 / 仓库 | 典故与介质 | 定位与职责 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
 | **禅院塔・籁** | [*Zojuta Lite*](https://github.com/L4ST-afk/zojuta-lite) | 江心屿东塔 · 水墨古榕 | **判据层快照**：17 卷 459 条「我这次算不算违规」的可机判问题 | 能读 · CC BY 4.0 |
-| **浮龟** | [*Vudgio*](https://github.com/L4ST-afk/vudgio) | 罗浮龟象 · 鳞格棱石 | **界面设计总承包**：定方向 → 出对比 → 写界面 → 配图 → 动效 → 盲审交付 | 能接 · Public |
-| **罗蛇** | [*Rassarpa*](https://github.com/L4ST-afk/rassarpa) | 罗浮蛇象 · 蜿蜒有节 | **中西文混排规则与引擎**：四分空隙、标点挤压与字体回退红线 | 能接 · Public |
-| **蝶花半梦** | [*Viola Somnians*](https://github.com/L4ST-afk/somnians) | 蝶栖花上 · 撕纸拼贴水彩 | **存量记忆库去重与安全归并**：同义候选逐对复判、单事务软删、按批回滚留痕 | 能装 · Public |
-| **来雪亭** | [*Lesciotia*](https://github.com/L4ST-afk/lesciotia) | 江心屿来雪亭 · 新版画雪景 | **双出口演示引擎**：同源输出自包含 HTML 与原生可编辑 PPTX，全离线 | 能接 · Public |
+| **浮龟** | [*Vudgio*](https://github.com/L4ST-afk/vudgio) | 罗浮龟象 · 鳞格棱石 | **界面设计总承包**：定方向 → 出对比 → 写界面 → 配图 → 动效 → 盲审交付 | 能接 · MIT |
+| **罗蛇** | [*Rassarpa*](https://github.com/L4ST-afk/rassarpa) | 罗浮蛇象 · 蜿蜒有节 | **中西文混排规则与引擎**：四分空隙、标点挤压与字体回退红线 | 能接 · MIT |
+| **蝶花半梦** | [*Viola Somnians*](https://github.com/L4ST-afk/somnians) | 蝶栖花上 · 撕纸拼贴水彩 | **存量记忆库去重与安全归并**：同义候选逐对复判、单事务软删、按批回滚留痕 | 能装 · MIT |
+| **来雪亭** | [*Lesciotia*](https://github.com/L4ST-afk/lesciotia) | 江心屿来雪亭 · 新版画雪景 | **双出口演示引擎**：同源输出自包含 HTML 与原生可编辑 PPTX，全离线 | 能接 · MIT |
 | **对鸟** | [*Deducere*](https://github.com/L4ST-afk/deducere) | 乐清《对鸟》· 錾金四鸟铭牌 | **证据链根因定位**：四问三账、先红后绿硬闸、30 条判据 | 能读 · MIT |
-| **天明渡** | [*Aurora*](https://github.com/L4ST-afk/aurora) | 温州麻行→上海十六铺 · 铜版夜航图 | **跨会话长程执行工位**：worktree 里实现／测试／双评审，停在 `ready_to_commit` 等人签字 | 能跑 · Public · **beta** |
+| **天明渡** | [*Aurora*](https://github.com/L4ST-afk/aurora) | 温州麻行→上海十六铺 · 铜版夜航图 | **跨会话长程执行工位**：worktree 里实现／测试／双评审，停在 `ready_to_commit` 等人签字 | 能跑 · Apache-2.0 · **beta** |
 | **竹青** | [*Gesaine*](https://github.com/L4ST-afk/gesaine) | 檐下黑羽灵鸦 · 虹光墨羽 | **说话人格判据卡**：旁观式清醒、护短不强留、给自由留门 | 能接 · MIT |
 | **照月桥** | *Cieyogium*（待发布） | 江心月照 · 构成主义月轮拱桥 | **视觉资产反拆与复用**：把成品反拆成可复用 JSON 月谱，再按意图合成为结构化出图提示词 | 待发布 |
 | **教狮** | *Quosinus*（待发布） | 风狮爷圆盾 · 黄昏廊下双少女对峙 | **学习过程编排**：定目标、探水平、分步开课与即时反馈、中断精确恢复 | 待发布 |
@@ -118,7 +118,7 @@
 
 - **是什么**：双出口演示引擎。同一份内容源，一边出零依赖自包含 HTML，一边出能在 PowerPoint 里真改的原生 PPTX。
 - **怎么用**：按 spec 写内容，跑生成器出两个出口。全离线，不联网。
-- **规模**：17 族梁架、9 瓦作、5 整册。
+- **规模**：17 族梁架、13 种瓦作、5 整册。
 - **介质**：江心屿来雪亭，新版画雪景。亭有梁架瓦作，一册一构。
 
 ## 对鸟 · Deducere
