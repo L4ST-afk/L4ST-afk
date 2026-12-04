@@ -1,5 +1,7 @@
 # L4ST-afk · Agent Skill Toolkit
 
+[简体中文](README.md) · English
+
 > East Dong'ou tales, between form and vessel; no trust in oral promises, only verifiable artifacts on record.
 > *From Dong'ou wind and craft to deterministic agent harnesses — no self-reported success, only verifiable artifacts.*
 

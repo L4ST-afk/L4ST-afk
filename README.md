@@ -1,5 +1,7 @@
 # L4ST-afk · Agent Skill 工具集
 
+[简体中文](README.md) · [English](README.en.md)
+
 > 东瓯旧事，形器之间；不信口头之诺，唯认落盘铁证。
 > *From Dong'ou wind and craft to deterministic agent harnesses — no self-reported success, only verifiable artifacts.*
 
