@@ -52,7 +52,9 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 
 **Four entry tiers**: **Installable** means one command produces readings after installation; **Connectable** means drop the whole directory into an agent's skills; **Readable** means pure documents and criteria; **Runnable** means you bring your own repository and credentials. For the first thing you can actually run, start with Viola Somnians.
 
-**Enhancement status on this page (say what is missing)**: the overview table and all sections are plain Markdown; clone and read, works offline. Cover images are enabled (`assets/` has all ten, one per project name; the two pending projects have no remote repository yet, their images are filed here first). `Enhancement not enabled: no CI workflow` — no build badge, no automatic table of contents. `Enhancement not enabled: no generator script` — the overview table is maintained by hand and does not fetch stars or update dates. ⛔ No empty-shell badges on this page.
+**How to read the status column (one rule only)**: `entry tier · license`. Maturity is appended only when a project is **not** stable — currently only Aurora is marked `beta`; anything unmarked follows its latest released version in `CHANGELOG`. **Version numbers live inside the repository only** — the status line at the top of a repo's `README` and its GitHub About carry the same string, with the in-repo `VERSION` as the single source of truth; this page carries no version number, so there is one less copy to keep in sync.
+
+**Enhancement status on this page (say what is missing)**: the overview table and all sections are plain Markdown; clone and read, works offline. Cover images are enabled (`assets/` has all ten, one per project name; the two pending projects have no remote repository yet, their images are filed here first). `Enhancement not enabled: no badges` — every repo already runs self-checks inside itself (`selfcheck.yml` / `tests.yml` / `docs.yml`), but a badge breaks the moment a repo or branch is renamed, so this page keeps plain text, no empty-shell badges, and no automatic table of contents. `Enhancement not enabled: no generator script` — the overview table is maintained by hand and does not fetch stars or update dates. ⛔ No empty-shell badges on this page.
 
 ---
 
@@ -143,7 +145,7 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 
 **Cross-session long-night execution: keep working through the night, stop at dawn and wait for your signature.**
 
-[github.com/L4ST-afk/aurora](https://github.com/L4ST-afk/aurora) · **beta (1.35.0-beta, known defects)**
+[github.com/L4ST-afk/aurora](https://github.com/L4ST-afk/aurora) · **beta (known defects, not stable)**
 
 - **What it is**: a recoverable executor for controlled engineering tasks. One card, one job: implement, build and test inside a temporary worktree, then have two or three independent reviewers verify the acceptance result and the code separately. When it passes, it stops at `ready_to_commit`; only after signature does it commit and land into the local main tree.
 - **How to use it**: write the card's acceptance commands → `aurora run --task <id>`; if it gets stuck, `--resume` continues, reusing only verified implementation, while build / test / goal / review / signature all run again. ⛔ No automatic commit, no push, no remote merge.
