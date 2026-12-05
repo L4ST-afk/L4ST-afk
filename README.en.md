@@ -39,7 +39,7 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 
 | Title | Latin name / repository | Allusion and medium | Role | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **禅院塔・籁** | [*Zojuta Lite*](https://github.com/L4ST-afk/zojuta-lite) | East Pagoda on Jiangxin Island · ink-wash banyan | **Criteria snapshot**: 17 volumes, 459 machine-checkable questions of the form "did I violate something this time?" | Readable · CC BY 4.0 |
+| **禅院塔・籁** | [*Zojuta Lite*](https://github.com/L4ST-afk/zojuta-lite) | East Pagoda on Jiangxin Island · ink-wash banyan | **Criteria snapshot**: 17 volumes, 460 machine-checkable questions of the form "did I violate something this time?" | Readable · CC BY 4.0 |
 | **浮龟** | [*Vudgio*](https://github.com/L4ST-afk/vudgio) | Luofu turtle · scale-grid stone | **Interface design, end to end**: direction → comparisons → screens → imagery → motion → blind-review delivery | Connectable · MIT |
 | **罗蛇** | [*Rassarpa*](https://github.com/L4ST-afk/rassarpa) | Luofu snake · winding with joints | **CJK–Latin typesetting rules and engine**: four spacing classes, punctuation squeeze, font-fallback red lines | Connectable · MIT |
 | **蝶花半梦** | [*Viola Somnians*](https://github.com/L4ST-afk/somnians) | Butterfly on a flower · torn-paper collage watercolour | **Memory-store deduplication and safe merge**: pairwise re-judgement of synonym candidates, single-transaction soft delete, batch rollback with records | Installable · MIT |
@@ -66,7 +66,7 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 
 [github.com/L4ST-afk/zojuta-lite](https://github.com/L4ST-afk/zojuta-lite) · CC BY 4.0
 
-- **What it is**: a criteria snapshot — 2026-11-24 snapshot, 2026-11-25 supplement, 17 volumes, 459 items. Each item answers one question: "did I violate something this time?"
+- **What it is**: a criteria snapshot — the 2026-11-24 snapshot, supplemented through 2026-12-05, 17 volumes, 460 items. Each item answers one question: "did I violate something this time?"
 - **How to use it**: do not read from the beginning. Go by the work in front of you — just wrote a gate → `02b`; reconciling accounts → `01b`; accepting a delivery → `06`.
 - **Boundary**: the main library is not open source. The runtime layer (gate implementations, self-check scripts, directory governance, release process) is not in this repository.
 - **Medium**: East Pagoda on Jiangxin Island. Built in the tenth year of Xiantong in the Tang dynasty; its corridors were removed and the body left hollow; a banyan at the top takes no soil, its roots hang down the pagoda's belly and its shade becomes the crown.
@@ -94,7 +94,7 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 
 - **What it is**: a rule set and tooling for mixing Chinese with Latin letters and digits. It turns "this looks wrong" into numbers you can measure.
 - **How to use it**: look up the rule in the criteria volume, then use the scripts under `tools/` to measure actual readings (including `text-autospace` measurements).
-- **Hard gates**: A1–A4 and C1 gates all green; letter spacing, squeeze and line breaking are each recomputable.
+- **Hard gates**: eight claims C1–C8, each carrying an evidence tier (measured / engine report / implementation constraint) and an expiry condition; letter spacing, squeeze and line breaking are each recomputable.
 - **Medium**: the Luofu snake, winding with joints. The snake moves in segments, and each joint is a gap.
 
 ## 蝶花半梦 · Viola Somnians
@@ -150,7 +150,7 @@ A modular toolkit built around **agent engineering, deterministic delivery, and 
 - **What it is**: a recoverable executor for controlled engineering tasks. One card, one job: implement, build and test inside a temporary worktree, then have two or three independent reviewers verify the acceptance result and the code separately. When it passes, it stops at `ready_to_commit`; only after signature does it commit and land into the local main tree.
 - **How to use it**: write the card's acceptance commands → `aurora run --task <id>`; if it gets stuck, `--resume` continues, reusing only verified implementation, while build / test / goal / review / signature all run again. ⛔ No automatic commit, no push, no remote merge.
 - **Hard gates**: exit-code evidence, path allowlists, chamber boundaries and budget ceilings are all judged offline; `selftest.py` runs a full self-check with zero third-party dependencies.
-- **Status (plainly)**: **beta** — the main chain runs, but sparse checkout, review-channel degradation, and preemption between multiple night runs on one machine still have open bugs. ⛔ Do not treat it as stable; before pointing it at a real repository, run a full chain in a scratch repo.
+- **Status (plainly)**: **beta** — the main chain runs; edge cases are still being closed out: sparse checkout, and preemption between multiple night runs on one machine. When an entire review channel is unavailable, the receipt reports it separately as `review_unavailable` (quota exhausted / 403 paywall); the remedy is switching seats or waiting for the reset, ⛔ not treating the artifact as unqualified. ⛔ Do not treat it as stable; before pointing it at a real repository, run a full chain in a scratch repo.
 - **Medium**: the old coastal route of eastern Zhejiang. The passenger ship Minzhu weighs anchor at Maheng, Wenzhou in the afternoon, leaves the Ou River mouth, crosses the night fog of the Zhoushan archipelago — 316 li — and berths at Shiliupu, Shanghai at dawn. The cover takes the ink blue and gold lines of a copperplate night passage.
 
 ---
